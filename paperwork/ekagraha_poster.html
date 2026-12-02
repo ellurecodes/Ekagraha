@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekagraha – RVCE Project Poster</title>
+  <style>
+    @page {
+      size: A2 portrait;
+      margin: 10mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #e5e7eb;
+      font-family: "Georgia", "Times New Roman", serif;
+      color: #111827;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .poster {
+      width: 1180px;
+      background: #f4f7fa;
+      border: 4px solid #1b4f8a;
+      padding: 14px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Header Banner */
+    .header {
+      background: #cfe3f4;
+      border: 2.5px solid #1b4f8a;
+      padding: 12px 18px;
+      display: grid;
+      grid-template-columns: 115px 1fr 185px;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .logo-box {
+      width: 105px;
+      height: 105px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .header-center {
+      text-align: center;
+    }
+
+    .college-name {
+      font-size: 23px;
+      font-weight: 700;
+      color: #0f2942;
+      letter-spacing: 0.2px;
+      margin-bottom: 4px;
+    }
+
+    .project-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0b1f33;
+      margin-bottom: 6px;
+    }
+
+    .team-row {
+      font-size: 13.5px;
+      color: #1f2937;
+      line-height: 1.45;
+    }
+
+    .mentor-line {
+      font-weight: 700;
+      color: #0f2942;
+    }
+
+    .header-right {
+      text-align: right;
+      font-size: 14px;
+      color: #0f2942;
+    }
+
+    .motto {
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .team-no {
+      font-size: 18px;
+      font-weight: 700;
+      border-bottom: 1.5px solid #1b4f8a;
+      display: inline-block;
+      padding-bottom: 2px;
+    }
+
+    /* Two-column main grid */
+    .columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 2px solid #1b4f8a;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-header {
+      background: #e5a93c;
+      border-bottom: 2px solid #1b4f8a;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 5px 10px;
+      color: #111827;
+    }
+
+    .card-body {
+      padding: 12px 15px;
+      font-size: 15px;
+      line-height: 1.48;
+      text-align: justify;
+    }
+
+    .card-body ul {
+      padding-left: 20px;
+      text-align: left;
+    }
+
+    .card-body li {
+      margin-bottom: 6px;
+    }
+
+    /* Methodology Dark Flowchart */
+    .methodology-card {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .methodology-body {
+      background: #14161a;
+      color: #e5e7eb;
+      padding: 18px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .step-row {
+      display: grid;
+      grid-template-columns: 62px 1fr 76px;
+      align-items: center;
+      gap: 12px;
+      background: #1c2026;
+      border: 1.5px solid #2f3744;
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .step-num {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      color: #38bdf8;
+      text-align: center;
+    }
+
+    .step-row:nth-child(3) .step-num { color: #f59e0b; }
+    .step-row:nth-child(5) .step-num { color: #10b981; }
+    .step-row:nth-child(7) .step-num { color: #60a5fa; }
+
+    .step-text h4 {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #93c5fd;
+      margin-bottom: 3px;
+      text-transform: uppercase;
+    }
+
+    .step-row:nth-child(3) .step-text h4 { color: #fcd34d; }
+    .step-row:nth-child(5) .step-text h4 { color: #6ee7b7; }
+    .step-row:nth-child(7) .step-text h4 { color: #93c5fd; }
+
+    .step-text p {
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12.8px;
+      line-height: 1.38;
+      color: #d1d5db;
+      text-align: left;
+    }
+
+    .step-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 2px solid #4b5563;
+      background: #111317;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .connector {
+      height: 14px;
+      border-left: 3px dashed #6b7280;
+      margin-left: 42px;
+    }
+
+    /* Tools Used split */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr 225px;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .tools-list {
+      font-size: 14.5px;
+      line-height: 1.45;
+      padding-left: 18px;
+    }
+
+    .tools-list li {
+      margin-bottom: 3px;
+    }
+
+    /* Results Table & Charts */
+    .results-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 12px 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12.5px;
+    }
+
+    .results-table th,
+    .results-table td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 8px;
+      text-align: center;
+    }
+
+    .results-table th {
+      background: #1b4f8a;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .results-table tr.highlight {
+      background: #fef3c7;
+      font-weight: 700;
+    }
+
+    .chart-box {
+      background: #0f172a;
+      border-radius: 8px;
+      padding: 10px;
+      color: #f8fafc;
+    }
+
+    .references-list {
+      font-size: 13.5px;
+      line-height: 1.45;
+      text-align: left;
+    }
+
+    .references-list p {
+      margin-bottom: 6px;
+    }
+
+    .qr-grid {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 10px 0;
+      gap: 16px;
+    }
+
+    .qr-item {
+      text-align: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 12px;
+      color: #374151;
+    }
+
+    .qr-box {
+      width: 112px;
+      height: 112px;
+      border: 2px solid #1b4f8a;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 6px auto;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .poster {
+        box-shadow: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo-box">
+        <svg viewBox="0 0 120 120" width="104" height="104" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="56" fill="#f8fafc" stroke="#1b4f8a" stroke-width="3" />
+          <circle cx="60" cy="60" r="44" fill="none" stroke="#1b4f8a" stroke-width="1.5" />
+          <path d="M60 22 L88 42 L78 88 L42 88 L32 42 Z" fill="#e5a93c" opacity="0.25" stroke="#1b4f8a" stroke-width="2" />
+          <text x="60" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#1b4f8a">RV</text>
+          <text x="60" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0f2942">INSTITUTIONS</text>
+        </svg>
+      </div>
+
+      <div class="header-center">
+        <div class="college-name">RV College of Engineering, Bengaluru - 560059.</div>
+        <div class="project-title">Title:- Ekagraha: Real-Time Edge AI Speech Denoising on ESP32-S3</div>
+        <div class="team-row">
+          [Student Name 1] | [Student Name 2] | [Student Name 3] | [Student Name 4]<br />
+          [1RV24XX001] | [1RV24XX002] | [1RV24XX003] | [1RV24XX004] &nbsp;
+          <span class="mentor-line">Mentor: [Prof. Mentor Name]</span>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="motto">Go, change the world</div>
+        <div class="team-no">Team No: ___</div>
+      </div>
+    </header>
+
+    <!-- MAIN TWO-COLUMN CONTENT -->
+    <div class="columns">
+      <!-- LEFT COLUMN -->
+      <div class="col">
+        <section class="card">
+          <div class="card-header">Introduction</div>
+          <div class="card-body">
+            Clear voice communication in noisy environments is critical for calls, hearing assistance, and edge voice interfaces. <strong>Ekagraha</strong> is a real-time, offline AI speech denoising system running on an <strong>ESP32-S3</strong> microcontroller. Using knowledge distillation from a 10.6M-parameter Resemble Enhance teacher model, Ekagraha trains a <strong>40.4K-parameter</strong> causal neural network that denoises 16 kHz microphone audio in 10 ms frames and streams clean digital PCM over USB-C to a smartphone for wired earphone playback.
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">Problem Definition</div>
+          <div class="card-body">
+            State-of-the-art speech enhancement models like Resemble Enhance (10.6M–353M parameters, 44.1 kHz, non-causal 30 s chunks) require GPUs or cloud servers and cannot fit within the 512 KB internal SRAM or 10 ms real-time budget of embedded microcontrollers. Cloud-based denoising also introduces network latency, recurring cost, and voice privacy risks. Therefore, there is a need for an ultra-compact, strictly causal, offline AI denoiser engineered specifically for low-cost edge hardware.
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">Objectives</div>
+          <div class="card-body">
+            <ul>
+              <li>To design a strictly causal, streaming speech-denoising student model under 50K parameters (40,402 params) operating at 16 kHz with 10 ms frame hops.</li>
+              <li>To distill separation quality from the 10.6M-parameter Resemble Enhance Denoiser offline teacher using hybrid clean + teacher supervision.</li>
+              <li>To compress the model via mixed-precision INT8 quantization (41.51 KB weights, 13.7 KB SRAM arena) without degrading speech intelligibility.</li>
+              <li>To deploy lock-free dual-core ESP-IDF firmware on ESP32-S3 using 5×64 mixed-radix FFT and PIE SIMD acceleration (&lt; 10 ms/frame).</li>
+              <li>To stream denoised audio over USB Audio Class 1.0 (UAC1) to an Android smartphone (Redmi Note 5 Pro) with zero external DAC hardware.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="card methodology-card">
+          <div class="card-header">Methodology</div>
+          <div class="methodology-body">
+            <div class="step-row">
+              <div class="step-num">01</div>
+              <div class="step-text">
+                <h4>Teacher Distillation &amp; Data Prep</h4>
+                <p>Mix clean LibriSpeech speech with ESC-50 noise (-5 to +15 dB SNR) at 16 kHz and cache offline denoised targets from the 10.6M Resemble Enhance teacher.</p>
+              </div>
+              <div class="step-icon">
+                <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="#38bdf8" stroke-width="2.2">
+                  <path d="M8 24h4l4-10 5 20 5-16 4 10 4-4h6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="connector"></div>
+
+            <div class="step-row">
+              <div class="step-num">02</div>
+              <div class="step-text">
+                <h4>Tiny Causal Student Model</h4>
+                <p>Train a 40.4K-param Depthwise-Separable CRN + unidirectional GRU(52) on 320-pt causal STFTs with SI-SNR, MR-STFT, and complex spectral losses.</p>
+              </div>
+              <div class="step-icon">
+                <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="#f59e0b" stroke-width="2.2">
+                  <rect x="10" y="10" width="28" height="28" rx="4"/>
+                  <path d="M18 18h12v12H18zM24 4v6M24 38v6M4 24h6M38 24h6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="connector"></div>
+
+            <div class="step-row">
+              <div class="step-num">03</div>
+              <div class="step-text">
+                <h4>Mixed-Precision INT8 Export</h4>
+                <p>Fold BatchNorm, verify ONNX streaming equivalence (&lt; 3e-7 diff), calibrate INT8 backbone + FP32 mask head (41.51 KB), and emit C++17 headers.</p>
+              </div>
+              <div class="step-icon">
+                <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="#10b981" stroke-width="2.2">
+                  <path d="M16 14l-8 10 8 10M32 14l8 10-8 10M27 10l-6 28" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="connector"></div>
+
+            <div class="step-row">
+              <div class="step-num">04</div>
+              <div class="step-text">
+                <h4>ESP32-S3 Dual-Core Firmware</h4>
+                <p>Core 1 runs I2S INMP441 RX + 5×64 mixed-radix FFT + SIMD NN inference; Core 0 streams 16 kHz PCM over USB UAC 1.0 to Android earphones.</p>
+              </div>
+              <div class="step-icon">
+                <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="#60a5fa" stroke-width="2.2">
+                  <path d="M24 8v22m0 0l-6-6m6 6l6-6M12 34v4h24v-4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="col">
+        <section class="card">
+          <div class="card-header">Tools used</div>
+          <div class="card-body">
+            <div class="tools-grid">
+              <ul class="tools-list">
+                <li>Python &amp; PyTorch</li>
+                <li>Resemble Enhance (Teacher)</li>
+                <li>ONNX &amp; ONNX Runtime</li>
+                <li>Mixed-Precision INT8</li>
+                <li>ESP-IDF 5.x &amp; FreeRTOS</li>
+                <li>ESP-DSP (5×64 FFT &amp; SIMD)</li>
+                <li>TinyUSB UAC 1.0</li>
+                <li>ESP32-S3-WROOM-1-N16R8</li>
+                <li>INMP441 I2S MEMS Mic</li>
+              </ul>
+              <svg viewBox="0 0 220 190" width="220" height="190" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="110" cy="95" r="72" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <!-- Spokes -->
+                <line x1="110" y1="95" x2="110" y2="26" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="110" y1="95" x2="176" y2="62" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="110" y1="95" x2="172" y2="136" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="110" y1="95" x2="110" y2="164" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="110" y1="95" x2="48" y2="136" stroke="#64748b" stroke-width="1.5"/>
+                <line x1="110" y1="95" x2="44" y2="62" stroke="#64748b" stroke-width="1.5"/>
+                <!-- Center Chip -->
+                <rect x="78" y="68" width="64" height="54" rx="8" fill="#1b4f8a"/>
+                <text x="110" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff">ESP32-S3</text>
+                <text x="110" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#93c5fd">40.4K AI</text>
+                <!-- Outer Nodes -->
+                <circle cx="110" cy="24" r="20" fill="#ffffff" stroke="#1b4f8a" stroke-width="1.8"/>
+                <text x="110" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0f2942">PyTorch</text>
+
+                <circle cx="178" cy="62" r="20" fill="#ffffff" stroke="#1b4f8a" stroke-width="1.8"/>
+                <text x="178" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0f2942">ONNX</text>
+
+                <circle cx="174" cy="136" r="20" fill="#ffffff" stroke="#1b4f8a" stroke-width="1.8"/>
+                <text x="174" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0f2942">ESP-DSP</text>
+
+                <circle cx="110" cy="166" r="20" fill="#ffffff" stroke="#1b4f8a" stroke-width="1.8"/>
+                <text x="110" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0f2942">UAC 1.0</text>
+
+                <circle cx="46" cy="136" r="20" fill="#ffffff" stroke="#1b4f8a" stroke-width="1.8"/>
+                <text x="46" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0f2942">INMP441</text>
+
+                <circle cx="42" cy="62" r="20" fill="#ffffff" stroke="#1b4f8a" stroke-width="1.8"/>
+                <text x="42" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="bold" fill="#0f2942">INT8</text>
+              </svg>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">Results and Discussions</div>
+          <div class="card-body">
+            Evaluated across 80 unseen 16 kHz noisy speech clips (LibriSpeech + ESC-50), the 40.4K-parameter student achieves <strong>+2.84 dB</strong> SI-SNR gain in FP32 and <strong>+2.59 dB</strong> in Mixed-INT8 while shrinking model weights from 42.5 MB (Teacher FP32) to <strong>41.51 KB</strong> (1,024× smaller) with a 13.7 KB SRAM arena and 2.47 ms CPU streaming latency.
+            <table class="results-table">
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th>Params</th>
+                  <th>Weights</th>
+                  <th>SI-SNR (dB) ↑</th>
+                  <th>LSD (dB) ↓</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Noisy Input</td>
+                  <td>—</td>
+                  <td>—</td>
+                  <td>6.18</td>
+                  <td>14.07</td>
+                </tr>
+                <tr>
+                  <td>Teacher (Resemble)</td>
+                  <td>10.62M</td>
+                  <td>42.5 MB</td>
+                  <td>14.78</td>
+                  <td>13.02</td>
+                </tr>
+                <tr>
+                  <td>Student FP32</td>
+                  <td>40.4K</td>
+                  <td>157.8 KB</td>
+                  <td>9.02</td>
+                  <td>16.43</td>
+                </tr>
+                <tr class="highlight">
+                  <td>Student Mixed-INT8</td>
+                  <td>40.4K</td>
+                  <td>41.5 KB</td>
+                  <td>8.77</td>
+                  <td>15.93</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="chart-box">
+              <svg viewBox="0 0 480 135" width="100%" height="125" xmlns="http://www.w3.org/2000/svg">
+                <text x="10" y="16" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#93c5fd">16 kHz SI-SNR Comparison (dB) &amp; Edge Footprint</text>
+                <!-- Bars -->
+                <text x="10" y="42" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">Noisy Input</text>
+                <rect x="135" y="32" width="105" height="14" rx="3" fill="#64748b"/>
+                <text x="246" y="43" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">6.18 dB</text>
+
+                <text x="10" y="66" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">Student Mixed-INT8</text>
+                <rect x="135" y="56" width="149" height="14" rx="3" fill="#f59e0b"/>
+                <text x="290" y="67" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#fcd34d">8.77 dB (41.5 KB)</text>
+
+                <text x="10" y="90" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">Student FP32</text>
+                <rect x="135" y="80" width="153" height="14" rx="3" fill="#38bdf8"/>
+                <text x="294" y="91" font-family="Arial, sans-serif" font-size="10.5" fill="#7dd3fc">9.02 dB (157.8 KB)</text>
+
+                <text x="10" y="114" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">Teacher (PC)</text>
+                <rect x="135" y="104" width="251" height="14" rx="3" fill="#10b981"/>
+                <text x="392" y="115" font-family="Arial, sans-serif" font-size="10.5" fill="#6ee7b7">14.78 dB (42.5 MB)</text>
+              </svg>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">Conclusions</div>
+          <div class="card-body">
+            Ekagraha demonstrates that real-time, privacy-preserving AI speech denoising can run completely offline on an ESP32-S3 microcontroller. By combining offline teacher distillation, a causal 40.4K-parameter DS-CRN architecture, mixed-precision INT8 quantization, and ESP-DSP SIMD acceleration, the system delivers clean 16 kHz voice over USB-C UAC 1.0 to standard Android smartphones without cloud dependency or external DACs.
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">References</div>
+          <div class="card-body references-list">
+            <p>[1] Resemble AI, &ldquo;Resemble Enhance: Speech Denoising and Enhancement with Deep Learning,&rdquo; GitHub Repository, 2023.</p>
+            <p>[2] V. Panayotov, G. Chen, D. Povey, and S. Khudanpur, &ldquo;Librispeech: An ASR corpus based on public domain audio books,&rdquo; in <em>IEEE ICASSP</em>, 2015, pp. 5206–5210.</p>
+            <p>[3] K. J. Piczak, &ldquo;ESC: Dataset for Environmental Sound Classification,&rdquo; in <em>ACM Multimedia</em>, 2015, pp. 1015–1018.</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">QR codes</div>
+          <div class="card-body">
+            <div class="qr-grid">
+              <div class="qr-item">
+                <div class="qr-box">
+                  <svg viewBox="0 0 100 100" width="94" height="94" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="26" height="26" fill="none" stroke="#111827" stroke-width="5"/>
+                    <rect x="14" y="14" width="10" height="10" fill="#111827"/>
+                    <rect x="68" y="6" width="26" height="26" fill="none" stroke="#111827" stroke-width="5"/>
+                    <rect x="76" y="14" width="10" height="10" fill="#111827"/>
+                    <rect x="6" y="68" width="26" height="26" fill="none" stroke="#111827" stroke-width="5"/>
+                    <rect x="14" y="76" width="10" height="10" fill="#111827"/>
+                    <path d="M40 10h10v10H40zm14 14h10v10H54zM40 40h20v20H40zm28 12h12v12H68zm-24 22h16v16H44zm28 4h14v14H72z" fill="#111827"/>
+                  </svg>
+                </div>
+                <div>Project GitHub Repo</div>
+              </div>
+              <div class="qr-item">
+                <div class="qr-box">
+                  <svg viewBox="0 0 100 100" width="94" height="94" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="26" height="26" fill="none" stroke="#111827" stroke-width="5"/>
+                    <rect x="14" y="14" width="10" height="10" fill="#111827"/>
+                    <rect x="68" y="6" width="26" height="26" fill="none" stroke="#111827" stroke-width="5"/>
+                    <rect x="76" y="14" width="10" height="10" fill="#111827"/>
+                    <rect x="6" y="68" width="26" height="26" fill="none" stroke="#111827" stroke-width="5"/>
+                    <rect x="14" y="76" width="10" height="10" fill="#111827"/>
+                    <path d="M44 12h12v12H44zm-4 28h12v12H40zm20 4h16v16H60zm-16 24h12v12H44zm22 10h18v12H66z" fill="#111827"/>
+                  </svg>
+                </div>
+                <div>Audio Demo &amp; Docs</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
